@@ -1,0 +1,4 @@
+Flask
+pandas
+youtube-comment-downloader
+openpyxl
